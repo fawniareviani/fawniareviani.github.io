@@ -12,6 +12,7 @@ body {
     line-height: 1.7;
 }
 
+/* Header */
 .header {
     background: linear-gradient(135deg, #f7b8ce, #fbd9e5);
     color: #704557;
@@ -28,6 +29,7 @@ body {
     font-size: 16px;
 }
 
+/* Section */
 .section {
     max-width: 850px;
     margin: 30px auto;
@@ -46,6 +48,7 @@ body {
     margin-bottom: 15px;
 }
 
+/* Content Card */
 .content-card {
     background-color: #ffffff;
     padding: 25px;
@@ -58,15 +61,7 @@ body {
     padding-left: 25px;
 }
 
-.content-card a {
-    color: #c45f88;
-    text-decoration: none;
-}
-
-.content-card a:hover {
-    text-decoration: underline;
-}
-
+/* Photo */
 .foto {
     display: block;
     width: 250px;
@@ -77,6 +72,61 @@ body {
     border: 4px solid #f7c5d8;
 }
 
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+    color: #a85c7b;
+    margin-top: 8px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #edbfd0;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    background-color: #fffafd;
+    color: #59434d;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #d4779a;
+    box-shadow: 0 0 5px rgba(212, 119, 154, 0.2);
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    background-color: #d4779a;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #b85f83;
+}
+
+/* Footer */
 footer {
     background-color: #f4c0d2;
     color: #704557;
@@ -85,6 +135,7 @@ footer {
     margin-top: 40px;
 }
 
+/* Responsive */
 @media (max-width: 600px) {
     .header h1 {
         font-size: 23px;
